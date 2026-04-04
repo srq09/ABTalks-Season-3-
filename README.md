@@ -1,2 +1,2 @@
-# ABTalks-Season-3-
-ABTalks (Season-3) (Task Day-01)
+# ABTalksOnAI-Season-3-
+ABTalksOnAI (Season-3) (Task Day-01)
